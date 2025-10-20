@@ -120,6 +120,12 @@ cc_library_shared {
         x86_64: {
             cflags: ["-DVA_DRIVERS_PATH=\"/vendor/lib64\""],
         },
+        arm: {
+            cflags: ["-DVA_DRIVERS_PATH=\"/vendor/lib\""],
+        },
+        arm64: {
+            cflags: ["-DVA_DRIVERS_PATH=\"/vendor/lib64\""],
+        },
     },
 
     vendor: true,
